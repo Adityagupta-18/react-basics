@@ -1,7 +1,10 @@
-function card(){
+function Card(props){
     return <div className="classcard">
-        <h1>I am a card! Lorem ipsum dolor sit amet ectetur adipisicing elit. Id</h1>
+        <img src={props.img} alt="" />
+        <h1>{props.name}, {props.age}</h1>
+        <p>Lorem ipsum dolor, sit lorem htis</p>
+        <button>click me</button>
         </div>
 }
 
-export default card;
+export default Card;

@@ -1,6 +1,6 @@
 const Navbar = () => {
   return (
-    <div className="navbar">navbar</div>
+    <div className="navbar">Navbar</div>
   )
 }
 
